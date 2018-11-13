@@ -1,2 +1,3 @@
 Welcome to the kszkepzes-frontend wiki!
- you can find our current plans. 
+
+[Here](https://github.com/DevTeamSCH/kszkepzes-frontend/wiki/Design-Plans) you can find our current plans. 
