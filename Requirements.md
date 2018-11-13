@@ -14,16 +14,18 @@
 * A házi feladatok oldalnak egy adminok számára készült oldala (képződő kiválasztása után látja a feltöltött feladatokat, majd a házi feladat osztályozását tudja megtenni)
 
 **Regisztráció, bejelentkezés:**
-* Ezek a 
+* Ezek a funkciók az auth.sch segítségével lesznek megvalósítva
+* A képzés előtt a hírekben és a főoldalon meghírdetésre kerül a regisztrációs időszak
+* A regisztrációs időszakban érvényes auth.sch accounttal rendelkező felhasználók regisztrálhatnak a képzésre
+* A regisztrációs időszak után csak érvényes regisztrációval rendelkezők tudnak bejelentkezni
+* A többi felhasználó tájékoztatása a regisztrációs időszak lejáratáról, további regisztráció nem lehetséges az adott képzés időszakában a következő képzésig
 
 **Funkciók, amelyek a bejelentkezés után érhetők el:**
--Bejelentkezés után mindenkinek megjelenik egy saját profil ablak is, információk a bejelentkezett felhasználóról.
--Jelszóváltoztatás, profilkép feltöltés, szobaszám v külsős, e-mail cím
--Ezen kívül: Házi feladat, itt lehet leadni a feladatokat, illetve itt lehet megtekinteni a beadott feladatokat. Az adott feladat kíválasztása után egy felugró ablakban tekinthetjük meg a feladat részleteit:
--feladat leírása,fájlkiválasztó, korábbi feltöltések,  kommentek az előző feltöltésekről, javító megnevezése
+* Bejelentkezés után mindenkinek megjelenik egy saját profil ablak is, információk a bejelentkezett felhasználóról.
+* Jelszóváltoztatás, profilkép feltöltés, szobaszám v külsős, e-mail cím
+* Ezen kívül: Házi feladat, itt lehet leadni a feladatokat, illetve itt lehet megtekinteni a beadott feladatokat. Az adott feladat kíválasztása után egy felugró ablakban tekinthetjük meg a feladat részleteit:
+* feladat leírása,fájlkiválasztó, korábbi feltöltések,  kommentek az előző feltöltésekről, javító megnevezése
 
 **További követelmények (a lista menet közben bővülhet):**
-* Jobb
-
--Ütemterv menüpont: Törölni, a hírekbe kerül minden ezzel kapcsolatos.
--Backend módosítása, ahol szükséges
+* Hatékonyabb mobileszköz-támogatás
+* Backend további fejlesztése a követelmények mentén
