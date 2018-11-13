@@ -23,8 +23,7 @@
 **Funkciók, amelyek a bejelentkezés után érhetők el:**
 * Mindenkinek megjelenik egy saját profil ablak, információkat a bejelentkezett felhasználóról (név, becenév, profilkép, szobaszám (vagy külsős), e-mail cím)
 * A profil ablakban elérhető funkciók: adatmódosítás (pl.: jelszóváltoztatás), profilkép feltöltés stb.
-* Ezen kívül: Házi feladat, itt lehet leadni a feladatokat, illetve itt lehet megtekinteni a beadott feladatokat. Az adott feladat kíválasztása után egy felugró ablakban tekinthetjük meg a feladat részleteit:
-* feladat leírása,fájlkiválasztó, korábbi feltöltések,  kommentek az előző feltöltésekről, javító megnevezése
+* Házi feladat oldal: itt lehet leadni a feladatokat, illetve itt lehet megtekinteni a beadottakat. Ez az oldal más a képzőknek és a képződőknek. A képződő az adott feladat kíválasztása után egy felugró ablakban tekintheti meg a feladat részleteit: feladat leírása, fájlkiválasztó, korábbi feltöltések,  kommentek az előző feltöltésekről, javító megnevezése stb. 
 
 **További követelmények (a lista menet közben bővülhet):**
 * Hatékonyabb mobileszköz-támogatás
